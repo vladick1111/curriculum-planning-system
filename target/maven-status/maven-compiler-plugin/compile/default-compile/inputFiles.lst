@@ -1,0 +1,15 @@
+C:\Users\Win10\eclipse-workspace\curriculum-planning-system\src\main\java\com\university\dao\FacultyDao.java
+C:\Users\Win10\eclipse-workspace\curriculum-planning-system\src\main\java\com\university\entity\Discipline.java
+C:\Users\Win10\eclipse-workspace\curriculum-planning-system\src\main\java\com\university\service\DisciplineService.java
+C:\Users\Win10\eclipse-workspace\curriculum-planning-system\src\main\java\com\university\filter\EncodingFilter.java
+C:\Users\Win10\eclipse-workspace\curriculum-planning-system\src\main\java\com\university\entity\Faculty.java
+C:\Users\Win10\eclipse-workspace\curriculum-planning-system\src\main\java\com\university\entity\Chair.java
+C:\Users\Win10\eclipse-workspace\curriculum-planning-system\src\main\java\com\university\service\FacultyService.java
+C:\Users\Win10\eclipse-workspace\curriculum-planning-system\src\main\java\com\university\servlet\FacultyServlet.java
+C:\Users\Win10\eclipse-workspace\curriculum-planning-system\src\main\java\com\university\dao\ChairDao.java
+C:\Users\Win10\eclipse-workspace\curriculum-planning-system\src\main\java\com\university\entity\Curriculum.java
+C:\Users\Win10\eclipse-workspace\curriculum-planning-system\src\main\java\com\university\util\JpaUtil.java
+C:\Users\Win10\eclipse-workspace\curriculum-planning-system\src\main\java\com\university\dao\CurriculumDao.java
+C:\Users\Win10\eclipse-workspace\curriculum-planning-system\src\main\java\com\university\service\CurriculumService.java
+C:\Users\Win10\eclipse-workspace\curriculum-planning-system\src\main\java\com\university\service\ChairService.java
+C:\Users\Win10\eclipse-workspace\curriculum-planning-system\src\main\java\com\university\dao\DisciplineDao.java
